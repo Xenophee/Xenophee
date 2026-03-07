@@ -34,6 +34,7 @@ Here are some ideas to get you started:
 
 <br>
 
+<!--
 <h2 align="center">Projets en cours</h2>
 
 <br>
@@ -51,7 +52,7 @@ Here are some ideas to get you started:
 
 
 </div>
-
+-->
 
 <br>
 
@@ -74,7 +75,6 @@ Here are some ideas to get you started:
                       <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SASS">
                       <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
                       <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-                      <img src="https://img.shields.io/badge/PHP-777bb3?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
                     </td>
                   </tr>
                   <tr>
@@ -90,24 +90,30 @@ Here are some ideas to get you started:
                     <td><strong>BDD</strong></td>
                     <td>
                         <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres">
-                        <img src="https://img.shields.io/badge/mysql-00566a?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
                         <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="Mongodb">
                     </td>
                   </tr>
                     <tr>
                     <td><strong>DevOps</strong></td>
                     <td>
+                        <img src="https://img.shields.io/badge/Git-df4c37?style=for-the-badge&logo=git&logoColor=white" alt="Git">
                         <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
                         <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="Github Actions">
+                    </td>
+                  </tr>
+                    <tr>
+                    <td><strong>Tests & Qualité</strong></td>
+                    <td>
+                        <img src="https://img.shields.io/badge/JUnit5-f5f5f5?style=for-the-badge&logo=junit5&logoColor=dc524a" alt="Junit">
+                        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+                        <img src="https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD" alt="SonarQube">
                     </td>
                   </tr>
                   <tr>
                     <td><strong>Outils</strong></td>
                     <td>
-                      <img src="https://img.shields.io/badge/Git-df4c37?style=for-the-badge&logo=git&logoColor=white" alt="Git">
                       <img src="https://img.shields.io/badge/Figma-ff7362?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
                         <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger">
-                        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
                     </td>
                   </tr>
             </tbody>
@@ -120,10 +126,18 @@ Here are some ideas to get you started:
 <br>
 
 
-<h2 align="center">Objectifs 2025-2026</h2>
+<h2 align="center">Prochains objectifs</h2>
 <br>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ansible,kubernetes,jenkins,nginx">
+  <img src="https://skillicons.dev/icons?i=angular,nginx,linux">
+</p>
+<br>
+<br>
+
+<h2 align="center">A venir plus tard</h2>
+<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ansible,kubernetes,jenkins,prometheus,grafana">
 </p>
 <br>
 <br>
