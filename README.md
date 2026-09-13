@@ -126,21 +126,6 @@ Here are some ideas to get you started:
 <br>
 
 
-<h2 align="center">Prochains objectifs</h2>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,nginx,linux">
-</p>
-<br>
-<br>
-
-<h2 align="center">A venir plus tard</h2>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ansible,kubernetes,jenkins,prometheus,grafana">
-</p>
-<br>
-<br>
 
 <h2 align="center">Statistiques</h2>
 <br>
