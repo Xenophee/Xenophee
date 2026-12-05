@@ -273,6 +273,7 @@ le temps a parfois judicieusement remises en question.
 
 
 
+
 ## V — L'atelier en quelques chiffres
 
 *Quelques traces laissées au fil des travaux, des expérimentations et des inévitables repentirs.*
@@ -280,9 +281,11 @@ le temps a parfois judicieusement remises en question.
 <br>
 
 <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Xenophee&bg_color=100D14&color=EEE7EC&title_color=D2B77F&line=C49BE0&point=D2B77F&area=true&area_color=795098&hide_border=true&radius=0&days=31&height=280&custom_title=Chronique%20des%2031%20derniers%20jours"
-         alt="Graphique de mes contributions GitHub au cours des 31 derniers jours"
-         width="100%">
+    <a href="https://github.com/Xenophee?tab=overview">
+        <img src="./assets/statistics/activity.svg"
+             alt="Chronique des 31 derniers jours : graphique quotidien de mes contributions GitHub."
+             width="100%">
+    </a>
 </p>
 
 <p align="center">
@@ -296,6 +299,7 @@ le temps a parfois judicieusement remises en question.
 <p align="center">
     <img src="./assets/branding/divider.svg" alt="" width="100%">
 </p>
+
 
 
 

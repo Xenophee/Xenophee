@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Chronique des 31 derniers jours</title>
+  <desc id="desc">Le graphique sera disponible après la première actualisation GitHub Actions.</desc>
+  <rect width="1200" height="420" fill="#100D14"/>
+  <rect x="12" y="12" width="1176" height="396" fill="none" stroke="#795098" stroke-opacity=".6"/>
+  <path d="M24 49 V24 H79 M1176 371 V396 H1121" fill="none" stroke="#D2B77F" stroke-opacity=".7"/>
+  <text x="600" y="178" text-anchor="middle" font-family="Georgia,serif" font-size="42" fill="#EEE7EC">Chronique des 31 derniers jours.</text>
+  <path d="M420 211 H580 M620 211 H780" stroke="#795098"/>
+  <path d="M600 204 L607 211 L600 218 L593 211 Z" fill="none" stroke="#D2B77F"/>
+  <text x="600" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#C5B3D0">En attente de la première actualisation.</text>
+</svg>
