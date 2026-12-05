@@ -272,38 +272,7 @@ le temps a parfois judicieusement remises en question.
 </p>
 
 
-
-
-## V — L'atelier en quelques chiffres
-
-*Quelques traces laissées au fil des travaux, des expérimentations et des inévitables repentirs.*
-
-<br>
-
-<p align="center">
-    <a href="https://github.com/Xenophee?tab=overview">
-        <img src="./assets/statistics/activity.svg"
-             alt="Chronique des 31 derniers jours : graphique quotidien de mes contributions GitHub."
-             width="100%">
-    </a>
-</p>
-
-<p align="center">
-    <sub>
-        <em>Chaque commit est une petite rature dans le grand manuscrit du logiciel.</em>
-    </sub>
-</p>
-
-<br>
-
-<p align="center">
-    <img src="./assets/branding/divider.svg" alt="" width="100%">
-</p>
-
-
-
-
-## VI — Correspondances
+## V — Correspondances
 
 *Il est des histoires qui se poursuivent hors de ces pages.*
 
