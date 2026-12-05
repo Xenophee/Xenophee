@@ -273,7 +273,7 @@ le temps a parfois judicieusement remises en question.
 
 
 
-## VI — L'atelier en quelques chiffres
+## V — L'atelier en quelques chiffres
 
 *Quelques traces laissées au fil des travaux, des expérimentations et des inévitables repentirs.*
 
@@ -299,7 +299,7 @@ le temps a parfois judicieusement remises en question.
 
 
 
-## V — Correspondances
+## VI — Correspondances
 
 *Il est des histoires qui se poursuivent hors de ces pages.*
 
